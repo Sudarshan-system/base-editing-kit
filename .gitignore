@@ -1,0 +1,12 @@
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+Raw Video/*
+!Raw Video/.keep
+renders/*
+!renders/.keep
+videos/
+.DS_Store
+Thumbs.db
