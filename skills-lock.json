@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "skills": {
+    "about-me": {
+      "source": "Mohcen56/ytb-edit-kit",
+      "commit": "833cf04c3890f1b1be06791936fffc7acacbd819",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/about-me/SKILL.md",
+      "computedHash": "4f747325cfde418b4f2135ddf7be5432d08db7e98647755ef722a00768eb7d41"
+    },
+    "design-system": {
+      "source": "Mohcen56/ytb-edit-kit",
+      "commit": "833cf04c3890f1b1be06791936fffc7acacbd819",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/design-system/SKILL.md",
+      "computedHash": "a77ff87c5d4a72a9885ba129bb4949281b13caa3bb642965ba9d9f6227c5f3b7"
+    },
+    "edit": {
+      "source": "Mohcen56/ytb-edit-kit",
+      "commit": "833cf04c3890f1b1be06791936fffc7acacbd819",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/edit/SKILL.md",
+      "computedHash": "783d007c7b3cce774bf3f14cb5a4c2a9d7f8caf54acd630c84f34e9ce9e650ee"
+    },
+    "script-and-audio": {
+      "source": "Mohcen56/ytb-edit-kit",
+      "commit": "833cf04c3890f1b1be06791936fffc7acacbd819",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/script-and-audio/SKILL.md",
+      "computedHash": "9af06b2160c4e3cbe08c8e9d7c072a6f240bb0a86e0df89de487d5d83924cb87"
+    }
+  }
+}
